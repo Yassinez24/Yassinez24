@@ -12,6 +12,8 @@ Je développe **Verifret**, un projet de contrôle des factures transport. Mon o
 
 J’ai réalisé un premier prototype avec un parcours de démonstration sur des données fictives. La prochaine étape est de valider la méthode lors d’audits pilotes et d’affiner les règles de contrôle à partir des retours métiers.
 
+[Voir la vitrine Verifret V2 et les démonstrations](https://verifret-v1.onrender.com)
+
 ## Projets Data et BI
 
 | Projet | Cas d’usage | Outils |
